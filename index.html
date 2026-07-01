@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>이지훈 · 포트폴리오</title>
-  <meta name="description" content="이지훈의 포트폴리오 사이트" />
+  <title>고지훈 · 백엔드 개발자 포트폴리오</title>
+  <meta name="description" content="실제 서비스를 운영하며 문제를 직접 찾고 해결해온 백엔드 개발자 고지훈의 포트폴리오" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -14,10 +14,11 @@
   <!-- ===== 헤더 / 네비게이션 ===== -->
   <header class="site-header">
     <nav class="nav container">
-      <a href="#home" class="nav__logo">Jihun.</a>
+      <a href="#home" class="nav__logo">Kojihun.</a>
       <ul class="nav__menu">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -29,9 +30,12 @@
     <!-- ===== HERO ===== -->
     <section class="hero container" id="home">
       <div class="hero__content">
-        <p class="hero__greeting">👋 안녕하세요, 저는</p>
-        <h1 class="hero__title">이지훈 입니다.</h1>
-        <p class="hero__subtitle">한 줄 소개를 여기에 적어주세요 (예: 사용자 경험을 고민하는 개발자)</p>
+        <p class="hero__greeting">👋 안녕하세요, 백엔드 개발자</p>
+        <h1 class="hero__title">고지훈 입니다.</h1>
+        <p class="hero__subtitle">
+          실제 서비스를 운영하며 문제를 직접 찾고 해결하는 과정에서 성장해온 백엔드 개발자입니다.
+          비즈니스 요구사항을 이해하고 실질적인 결과로 연결하는 개발을 지향합니다.
+        </p>
         <div class="hero__actions">
           <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
           <a href="#contact" class="btn btn--ghost">연락하기</a>
@@ -44,23 +48,87 @@
       <h2 class="section__title">About</h2>
       <div class="about">
         <p class="about__text">
-          자기소개 문단을 여기에 작성해주세요. 어떤 사람인지, 무엇에 관심이 있는지,
-          어떤 가치를 중요하게 생각하는지 등을 2~4문장으로 적으면 좋아요.
-          (이력서 보면서 함께 채워요.)
+          약 4년간 B2B 쇼핑몰 서비스의 상품·주문·검색 전반을 담당하며,
+          N+1 문제 개선으로 응답속도를 4초에서 1초 이내로 단축하고,
+          수동으로 진행하던 경쟁사 가격 비교 작업을 Java 기반 크롤링 시스템으로 자동화해
+          담당자들의 업무 효율을 크게 개선한 경험이 있습니다.
+          <em>"이거 없으면 안 된다"</em>는 피드백을 직접 들을 만큼 실질적인 임팩트를 만들어왔습니다.
         </p>
+        <p class="about__text">
+          이후 Laravel 12 기반 쇼핑몰을 기획부터 AWS 배포까지 혼자 완성하며,
+          결제 멱등성, 비동기 Queue 처리, CI/CD 자동화 등 실무에서 채우지 못했던 영역을 직접 구현했습니다.
+          PHP/Laravel을 중심으로 MySQL, Redis, Docker, Linux 환경에서의 운영 경험을 갖추고 있습니다.
+        </p>
+        <ul class="about__facts">
+          <li><strong>경력</strong> 백엔드 개발 4년 1개월</li>
+          <li><strong>학력</strong> 명지대학교 컴퓨터공학과 (4년제 졸업)</li>
+          <li><strong>자격</strong> 정보처리기사 (2023.11)</li>
+          <li><strong>병역</strong> 군필 (육군 병장 만기전역)</li>
+        </ul>
       </div>
     </section>
 
     <!-- ===== SKILLS ===== -->
     <section class="section container" id="skills">
       <h2 class="section__title">Skills</h2>
-      <div class="skills">
-        <span class="skill-tag">HTML</span>
-        <span class="skill-tag">CSS</span>
-        <span class="skill-tag">JavaScript</span>
-        <span class="skill-tag">기술을</span>
-        <span class="skill-tag">여기에</span>
-        <span class="skill-tag">추가하세요</span>
+      <div class="skills-groups">
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <div class="skills">
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">Laravel</span>
+            <span class="skill-tag">CodeIgniter</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">REST API</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Data</h3>
+          <div class="skills">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Redis</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Infra / DevOps</h3>
+          <div class="skills">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Nginx</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">GitHub Actions</span>
+            <span class="skill-tag">Git</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <div class="skills">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Vite</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE ===== -->
+    <section class="section container" id="experience">
+      <h2 class="section__title">Experience</h2>
+      <div class="timeline">
+        <article class="timeline__item">
+          <div class="timeline__head">
+            <h3 class="timeline__role">대원씨티에스㈜ · IT혁신팀 주임</h3>
+            <span class="timeline__period">2022.01 – 2026.01 · 4년 1개월</span>
+          </div>
+          <p class="timeline__summary">B2B 쇼핑몰의 상품·주문·발주·배송·계정 등 커머스 핵심 도메인 개발 및 운영 (PHP, CodeIgniter)</p>
+          <ul class="timeline__points">
+            <li><strong>성능 최적화</strong> — 검색/상품 조회의 N+1 문제를 상품코드 기반 일괄 조회로 전환, 응답속도 <strong>4초 → 1초 이내</strong>로 단축</li>
+            <li><strong>가격 비교 자동화</strong> — Java(Jsoup + Selenium) 기반 경쟁사 가격 크롤링 시스템을 신규 개발, 수작업을 실시간 자동 비교로 전환</li>
+            <li><strong>대용량 수집</strong> — 멀티스레드 + 프록시 + 우선순위 큐 병렬 처리, cron으로 일 약 2만 건 자동 수집</li>
+            <li><strong>대표상품 관리</strong> — 개별 상품을 대표/하위상품 구조로 통합 관리하는 기능 단독 개발, DB·검색엔진 연동 구조 설계</li>
+            <li><strong>DB 운영</strong> — MySQL 테이블 설계, 인덱스 최적화, 슬로우 쿼리 분석 및 레거시 리팩토링</li>
+          </ul>
+        </article>
       </div>
     </section>
 
@@ -68,48 +136,30 @@
     <section class="section container" id="projects">
       <h2 class="section__title">Projects</h2>
       <div class="projects">
-        <!-- 프로젝트 카드 (복사해서 개수만큼 추가) -->
-        <article class="card">
-          <div class="card__thumb">🖼️</div>
+        <article class="card card--wide">
           <div class="card__body">
-            <h3 class="card__title">프로젝트 이름</h3>
-            <p class="card__desc">프로젝트에 대한 간단한 설명을 적어주세요.</p>
+            <div class="card__titlebar">
+              <h3 class="card__title">DEVSMILE — Laravel 쇼핑몰</h3>
+              <span class="card__badge">개인 프로젝트 · 1인 단독</span>
+            </div>
+            <p class="card__desc">
+              기획부터 개발, AWS 배포까지 전 과정을 혼자 수행한 커머스 서비스.
+              결제 멱등성, 비동기 Queue, CI/CD 등 실무에서 미처 다루지 못했던 영역을 직접 구현했습니다.
+            </p>
+            <ul class="card__highlights">
+              <li>💳 토스페이먼츠 위젯 SDK v2 연동 · <code>DB::transaction + lockForUpdate</code>로 동시 결제 직렬화(멱등성 보장), 재고 부족 시 자동 롤백·결제 취소</li>
+              <li>📨 Laravel Queue + Redis 비동기 이메일 발송, Queue Worker 컨테이너 분리</li>
+              <li>🐳 Dockerfile 멀티스테이지 빌드 · Docker Compose 7개 컨테이너 운영(nginx/PHP-FPM/MySQL/Redis/Worker/Scheduler/certbot)</li>
+              <li>🚀 GitHub Actions CI/CD — main push 시 자동 빌드·마이그레이션·캐시 갱신, AWS Lightsail 배포</li>
+            </ul>
             <div class="card__tags">
-              <span>Tech1</span><span>Tech2</span>
+              <span>PHP 8.4</span><span>Laravel 12</span><span>MySQL 8.0</span><span>Redis</span>
+              <span>Docker</span><span>Nginx</span><span>AWS Lightsail</span><span>GitHub Actions</span>
+              <span>Tailwind</span><span>Vite</span>
             </div>
             <div class="card__links">
-              <a href="#" target="_blank" rel="noopener">GitHub</a>
-              <a href="#" target="_blank" rel="noopener">Demo</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__thumb">🖼️</div>
-          <div class="card__body">
-            <h3 class="card__title">프로젝트 이름</h3>
-            <p class="card__desc">프로젝트에 대한 간단한 설명을 적어주세요.</p>
-            <div class="card__tags">
-              <span>Tech1</span><span>Tech2</span>
-            </div>
-            <div class="card__links">
-              <a href="#" target="_blank" rel="noopener">GitHub</a>
-              <a href="#" target="_blank" rel="noopener">Demo</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__thumb">🖼️</div>
-          <div class="card__body">
-            <h3 class="card__title">프로젝트 이름</h3>
-            <p class="card__desc">프로젝트에 대한 간단한 설명을 적어주세요.</p>
-            <div class="card__tags">
-              <span>Tech1</span><span>Tech2</span>
-            </div>
-            <div class="card__links">
-              <a href="#" target="_blank" rel="noopener">GitHub</a>
-              <a href="#" target="_blank" rel="noopener">Demo</a>
+              <a href="https://github.com/kojihun123/devsmile" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://devsmile.org" target="_blank" rel="noopener">라이브 데모 ↗</a>
             </div>
           </div>
         </article>
@@ -119,18 +169,18 @@
     <!-- ===== CONTACT ===== -->
     <section class="section container" id="contact">
       <h2 class="section__title">Contact</h2>
-      <p class="contact__lead">연락 주시면 반갑게 답변드릴게요!</p>
+      <p class="contact__lead">연락 주시면 반갑게 답변드리겠습니다!</p>
       <div class="contact__links">
-        <a href="mailto:rhehddl97@gmail.com" class="btn btn--primary">✉️ 이메일</a>
-        <a href="https://github.com/" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
-        <a href="#" target="_blank" rel="noopener" class="btn btn--ghost">LinkedIn</a>
+        <a href="mailto:rhehddl97@gmail.com" class="btn btn--primary">✉️ rhehddl97@gmail.com</a>
+        <a href="https://github.com/kojihun123" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+        <a href="https://devsmile.org" target="_blank" rel="noopener" class="btn btn--ghost">devsmile.org</a>
       </div>
     </section>
   </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p class="container">© <span id="year"></span> 이지훈. Built with HTML, CSS & JS.</p>
+    <p class="container">© <span id="year"></span> 고지훈. Built with HTML, CSS & JS.</p>
   </footer>
 
   <script src="js/main.js"></script>
