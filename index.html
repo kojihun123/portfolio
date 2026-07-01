@@ -114,14 +114,12 @@
           <div class="skills">
             <span class="skill-tag">Selenium</span>
             <span class="skill-tag">JSoup</span>
-            <span class="skill-tag">APScheduler</span>
             <span class="skill-tag">프록시 풀</span>
           </div>
         </div>
         <div class="skill-group">
           <h3>🔗 Integration</h3>
           <div class="skills">
-            <span class="skill-tag">ERP 연동 (두드림)</span>
             <span class="skill-tag">카카오 알림톡</span>
             <span class="skill-tag">MS Graph API</span>
             <span class="skill-tag">토스페이먼츠</span>
@@ -233,19 +231,6 @@
 
         <article class="card">
           <div class="card__body">
-            <h3 class="card__title">🔎 KONAN 검색엔진 구축·운영</h3>
-            <p class="card__desc">코난 검색엔진(KONAN Search 5)을 도입해 MySQL View 기반 상품 전문(全文) 검색을 구축·운영.</p>
-            <ul class="card__highlights">
-              <li>외부 커넥터로 DB 컬럼 → 검색 필드 매핑, KQL(DDL) 스크립트로 필드 타입·인덱스 정의</li>
-              <li>전체 색인(매일 01:00)·증분 색인(5분)·상품 테이블(30초) 자동 색인 스케줄 구성</li>
-              <li>컬럼 추가부터 색인·검증까지 표준 운영 절차 정립으로 유지보수성 확보</li>
-            </ul>
-            <div class="card__tags"><span>KONAN Search 5</span><span>KQL</span><span>MySQL View</span><span>External Connector</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
             <h3 class="card__title">🤖 AI 부품 호환성 체크 API</h3>
             <p class="card__desc">PC 부품 리스트를 입력받아 LLM으로 부품 간 호환성을 자동 판단하고 결과를 HTML로 반환하는 API.</p>
             <ul class="card__highlights">
@@ -272,32 +257,6 @@
 
         <article class="card">
           <div class="card__body">
-            <h3 class="card__title">📦 통합발주 시스템 (ERP 연동)</h3>
-            <p class="card__desc">거래처 주문을 유선·오프라인 대신 온라인 견적 → 확인 → 확정 흐름으로 통합한 발주 플랫폼.</p>
-            <ul class="card__highlights">
-              <li>두드림 ERP 연동, ESTM_YN 플래그로 통합발주(견적)와 일반 매출오더 구분</li>
-              <li>견적 생성 시 거래처 담당자에게 카카오 알림톡으로 견적 확인 링크 발송</li>
-              <li>웹/앱 딥링크 분기 처리, 주문 확정·재요청을 프로시저로 처리 및 로그 기록</li>
-            </ul>
-            <div class="card__tags"><span>PHP</span><span>MSSQL Procedure</span><span>두드림 ERP</span><span>카카오 알림톡</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">⚙️ 자동 발주 프로그램</h3>
-            <p class="card__desc">사람이 수동으로 처리하던 발주 업무를 조건 기반 판단 로직과 웹 자동화로 무인화한 프로그램.</p>
-            <ul class="card__highlights">
-              <li>Selenium으로 로그인·주문 조회·선택·발주 제출까지 웹 자동화</li>
-              <li>재고사용·구매·공급가/판매가 비교 등 조건별 발주 허용/제외 판단 로직 구현</li>
-              <li>APScheduler cron으로 평일 업무시간 10분 간격 실행, 처리 상태(RUNNING/COMPLETED/FAILED) DB 기록</li>
-            </ul>
-            <div class="card__tags"><span>Python</span><span>Selenium</span><span>APScheduler</span><span>MySQL</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
             <h3 class="card__title">🛒 외부 마켓 주문 자동화</h3>
             <p class="card__desc">외부 마켓(MMPI·아이마켓) 주문을 컴코 정식 주문으로 자동 생성·확정하는 관리자 자동화 기능.</p>
             <ul class="card__highlights">
@@ -306,19 +265,6 @@
               <li>RPA API 연동으로 거래명세서·꼬리표 이미지 자동 수집</li>
             </ul>
             <div class="card__tags"><span>PHP</span><span>CodeIgniter 2</span><span>MySQL Procedure</span><span>RPA</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">🏭 조립창고 창고이동 발주</h3>
-            <p class="card__desc">조립·컴코PC 주문의 발주·창고이동·출고 전 과정을 기준 창고(김포조립센터)로 일원화한 물류 처리 기능.</p>
-            <ul class="card__highlights">
-              <li>결제 완료 시 기준 창고 설정, 창고이동 발주 시 최종 수신 창고를 강제 집결</li>
-              <li>두드림 WMS 연동 STO/DO 기반 창고이동, 수령확인·매핑 처리 함수화</li>
-              <li>발주 전 창고값 검증으로 미설정 주문의 오발주 사전 차단</li>
-            </ul>
-            <div class="card__tags"><span>PHP</span><span>MySQL</span><span>두드림 WMS</span><span>STO/DO</span></div>
           </div>
         </article>
       </div>
