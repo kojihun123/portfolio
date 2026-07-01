@@ -279,6 +279,16 @@ a { color: inherit; text-decoration: none; }
 }
 .card--wide { grid-column: 1 / -1; }
 
+.projects__subhead {
+  grid-column: 1 / -1;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 20px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--text-soft);
+}
+
 .card__titlebar {
   display: flex;
   flex-wrap: wrap;

@@ -86,6 +86,9 @@
             <span class="skill-tag">Laravel</span>
             <span class="skill-tag">CodeIgniter</span>
             <span class="skill-tag">Java</span>
+            <span class="skill-tag">Spring MVC</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">FastAPI</span>
             <span class="skill-tag">REST API</span>
           </div>
         </div>
@@ -93,7 +96,36 @@
           <h3>🗄️ Database</h3>
           <div class="skills">
             <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">MS SQL Server</span>
             <span class="skill-tag">Redis</span>
+            <span class="skill-tag">Stored Procedure</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>🔎 Search & AI</h3>
+          <div class="skills">
+            <span class="skill-tag">KONAN Search</span>
+            <span class="skill-tag">OpenAI / LLM</span>
+            <span class="skill-tag">전문검색 색인</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>🤖 Automation & Crawling</h3>
+          <div class="skills">
+            <span class="skill-tag">Selenium</span>
+            <span class="skill-tag">JSoup</span>
+            <span class="skill-tag">APScheduler</span>
+            <span class="skill-tag">프록시 풀</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>🔗 Integration</h3>
+          <div class="skills">
+            <span class="skill-tag">ERP 연동 (두드림)</span>
+            <span class="skill-tag">카카오 알림톡</span>
+            <span class="skill-tag">MS Graph API</span>
+            <span class="skill-tag">토스페이먼츠</span>
+            <span class="skill-tag">RPA</span>
           </div>
         </div>
         <div class="skill-group">
@@ -168,6 +200,125 @@
               <a href="https://github.com/kojihun123/devsmile" target="_blank" rel="noopener">GitHub ↗</a>
               <a href="https://devsmile.org" target="_blank" rel="noopener">라이브 데모 ↗</a>
             </div>
+          </div>
+        </article>
+
+        <h3 class="projects__subhead">대원씨티에스 · 주요 실무 프로젝트</h3>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🕷️ 경쟁사 가격 비교 크롤링 시스템</h3>
+            <p class="card__desc">경쟁사 상품 가격·쿠폰을 자동 수집·비교하고 자사 가격을 자동 갱신하는 3계층(프론트·API·크롤러) 시스템.</p>
+            <ul class="card__highlights">
+              <li>Selenium + JSoup 하이브리드 크롤링, 계정·프록시 풀 라운드로빈 병렬 수집으로 차단 리스크 분산</li>
+              <li>전체/중요상품 스케줄 크롤링 + 15분 주기 헬스체크 알림톡·리포트 메일 모니터링</li>
+              <li>수집 성공 시 자사 가격 자동 갱신, DB 조회·갱신 3회 재시도 패턴 적용</li>
+            </ul>
+            <div class="card__tags"><span>Java 8</span><span>Spring MVC</span><span>Selenium</span><span>JSoup</span><span>Proxy Pool</span><span>Tomcat</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🧩 대표상품(옵션 통합) 관리 시스템</h3>
+            <p class="card__desc">옵션만 다른 동일 상품군을 하나의 대표상품으로 묶어 검색 결과 중복 노출을 제거한 상품 관리 시스템.</p>
+            <ul class="card__highlights">
+              <li>대표상품 마스터 · 하위상품 매핑 2테이블 구조 설계, 복잡한 정리 로직은 DB 프로시저로 분리</li>
+              <li>5분 주기 DB 이벤트 프로시저로 품절/무의미 그룹 정리 및 대표상품 정합성 자동 관리</li>
+              <li>임시-기존 테이블 비교 DELTA 증분 색인으로 검색엔진 연동, GROUP_CONCAT 키워드 색인</li>
+            </ul>
+            <div class="card__tags"><span>PHP</span><span>MySQL Procedure</span><span>MySQL Event</span><span>KONAN Search</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🔎 KONAN 검색엔진 구축·운영</h3>
+            <p class="card__desc">코난 검색엔진(KONAN Search 5)을 도입해 MySQL View 기반 상품 전문(全文) 검색을 구축·운영.</p>
+            <ul class="card__highlights">
+              <li>외부 커넥터로 DB 컬럼 → 검색 필드 매핑, KQL(DDL) 스크립트로 필드 타입·인덱스 정의</li>
+              <li>전체 색인(매일 01:00)·증분 색인(5분)·상품 테이블(30초) 자동 색인 스케줄 구성</li>
+              <li>컬럼 추가부터 색인·검증까지 표준 운영 절차 정립으로 유지보수성 확보</li>
+            </ul>
+            <div class="card__tags"><span>KONAN Search 5</span><span>KQL</span><span>MySQL View</span><span>External Connector</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🤖 AI 부품 호환성 체크 API</h3>
+            <p class="card__desc">PC 부품 리스트를 입력받아 LLM으로 부품 간 호환성을 자동 판단하고 결과를 HTML로 반환하는 API.</p>
+            <ul class="card__highlights">
+              <li>캐시-우선 전략 : DB 스펙 캐시 우선 조회, 없으면 OpenAI로 스펙 추출 후 저장해 중복 호출·비용 절감</li>
+              <li>카테고리별 SPEC_GUIDE 프롬프트 + 구조화 스키마 파싱(status/reason/요약)으로 응답 품질 확보</li>
+              <li>결과 테이블·요약 문구를 HTML로 자동 렌더링해 수작업 검토 부담 제거</li>
+            </ul>
+            <div class="card__tags"><span>Python</span><span>FastAPI</span><span>OpenAI</span><span>SQLAlchemy</span><span>Docker</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🎯 OKR 성과관리 시스템</h3>
+            <p class="card__desc">OKR 수립부터 성과관리, 협업 미팅까지 지원하는 사내 웹 플랫폼 (멀티 테넌트 운영).</p>
+            <ul class="card__highlights">
+              <li>CodeIgniter 4 MVC + MS SQL 다중 DB 그룹(default/okrdb/ctsdb) 구성</li>
+              <li>OKR 맵·이니셔티브·사례 공유·CFR/스프린트 미팅 등 성과관리 전 과정 모듈 구현</li>
+              <li>Microsoft Graph(캘린더·메일) 및 사내 암호화 API 기반 토큰 자동 로그인 연동</li>
+            </ul>
+            <div class="card__tags"><span>PHP</span><span>CodeIgniter 4</span><span>MS SQL Server</span><span>MS Graph API</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">📦 통합발주 시스템 (ERP 연동)</h3>
+            <p class="card__desc">거래처 주문을 유선·오프라인 대신 온라인 견적 → 확인 → 확정 흐름으로 통합한 발주 플랫폼.</p>
+            <ul class="card__highlights">
+              <li>두드림 ERP 연동, ESTM_YN 플래그로 통합발주(견적)와 일반 매출오더 구분</li>
+              <li>견적 생성 시 거래처 담당자에게 카카오 알림톡으로 견적 확인 링크 발송</li>
+              <li>웹/앱 딥링크 분기 처리, 주문 확정·재요청을 프로시저로 처리 및 로그 기록</li>
+            </ul>
+            <div class="card__tags"><span>PHP</span><span>MSSQL Procedure</span><span>두드림 ERP</span><span>카카오 알림톡</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">⚙️ 자동 발주 프로그램</h3>
+            <p class="card__desc">사람이 수동으로 처리하던 발주 업무를 조건 기반 판단 로직과 웹 자동화로 무인화한 프로그램.</p>
+            <ul class="card__highlights">
+              <li>Selenium으로 로그인·주문 조회·선택·발주 제출까지 웹 자동화</li>
+              <li>재고사용·구매·공급가/판매가 비교 등 조건별 발주 허용/제외 판단 로직 구현</li>
+              <li>APScheduler cron으로 평일 업무시간 10분 간격 실행, 처리 상태(RUNNING/COMPLETED/FAILED) DB 기록</li>
+            </ul>
+            <div class="card__tags"><span>Python</span><span>Selenium</span><span>APScheduler</span><span>MySQL</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🛒 외부 마켓 주문 자동화</h3>
+            <p class="card__desc">외부 마켓(MMPI·아이마켓) 주문을 컴코 정식 주문으로 자동 생성·확정하는 관리자 자동화 기능.</p>
+            <ul class="card__highlights">
+              <li>사이트별 임시주문 등록 → 공통 로직으로 정식 주문 생성·확정 (유효성 검증·정규화 포함)</li>
+              <li>품목코드 ↔ 상품코드 사전 매핑, 여신 한도 LOCK·확정은 DB 프로시저로 처리</li>
+              <li>RPA API 연동으로 거래명세서·꼬리표 이미지 자동 수집</li>
+            </ul>
+            <div class="card__tags"><span>PHP</span><span>CodeIgniter 2</span><span>MySQL Procedure</span><span>RPA</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__body">
+            <h3 class="card__title">🏭 조립창고 창고이동 발주</h3>
+            <p class="card__desc">조립·컴코PC 주문의 발주·창고이동·출고 전 과정을 기준 창고(김포조립센터)로 일원화한 물류 처리 기능.</p>
+            <ul class="card__highlights">
+              <li>결제 완료 시 기준 창고 설정, 창고이동 발주 시 최종 수신 창고를 강제 집결</li>
+              <li>두드림 WMS 연동 STO/DO 기반 창고이동, 수령확인·매핑 처리 함수화</li>
+              <li>발주 전 창고값 검증으로 미설정 주문의 오발주 사전 차단</li>
+            </ul>
+            <div class="card__tags"><span>PHP</span><span>MySQL</span><span>두드림 WMS</span><span>STO/DO</span></div>
           </div>
         </article>
       </div>
