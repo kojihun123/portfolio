@@ -38,9 +38,13 @@ const PROJECTS = [
     period: "대원씨티에스",
     role: "백엔드 개발",
     featured: true,
+    thumbnail: "assets/img/crawl-1-main.png",
     tech: ["Java 8", "Spring MVC", "Selenium", "JSoup", "Proxy Pool", "Tomcat"],
     summary: "경쟁사 상품 가격·쿠폰을 자동 수집·비교하고 자사 가격을 자동 갱신하는 3계층(프론트·API·크롤러) 시스템.",
-    screenshots: [],
+    screenshots: [
+      { src: "assets/img/crawl-1-main.png", caption: "관리자 메인 · 검색·필터 · 상품 가격·마진 비교 그리드 (데이터 마스킹)" },
+      { src: "assets/img/crawl-2-log.png", caption: "가격 로그 · 조건별 필터링 및 수집 로그 조회 (데이터 마스킹)" },
+    ],
     description:
       "담당자가 경쟁사 사이트를 직접 방문해 수작업으로 가격을 비교하던 업무를 자동화하기 위해 신규 개발했습니다. 프론트·API·크롤러 3계층 구조로 설계하고, 차단 리스크를 분산하는 안정적인 병렬 수집 파이프라인을 구축했습니다.",
     highlights: [
@@ -56,9 +60,15 @@ const PROJECTS = [
     title: "대표상품(옵션 통합) 관리 시스템",
     period: "대원씨티에스",
     role: "백엔드 개발",
+    thumbnail: "assets/img/rep-4-front.png",
     tech: ["PHP", "MySQL Procedure", "MySQL Event", "KONAN Search"],
     summary: "옵션만 다른 동일 상품군을 하나의 대표상품으로 묶어 검색 결과 중복 노출을 제거한 상품 관리 시스템.",
-    screenshots: [],
+    screenshots: [
+      { src: "assets/img/rep-1-setting.png", caption: "대표상품 설정 · 상품 검색 후 대표상품 지정 (데이터 마스킹)" },
+      { src: "assets/img/rep-2-mapping.png", caption: "하위상품 매핑 · 대표상품에 하위 옵션 상품 연결 (데이터 마스킹)" },
+      { src: "assets/img/rep-3-options.png", caption: "대표상품 옵션 리스트 · 통합 관리 (데이터 마스킹)" },
+      { src: "assets/img/rep-4-front.png", caption: "프론트 적용 · 하위상품 검색 시 대표상품으로 노출" },
+    ],
     description:
       "SSD 용량처럼 옵션만 다른 상품이 검색 결과에 모두 노출되어 목록이 지저분해지는 문제를 해결하기 위해, 대표상품 개념을 도입하고 단독으로 개발했습니다.",
     highlights: [
@@ -73,9 +83,13 @@ const PROJECTS = [
     title: "AI 부품 호환성 체크 API",
     period: "대원씨티에스",
     role: "백엔드 개발",
+    thumbnail: "assets/img/ai-2-result.png",
     tech: ["Python", "FastAPI", "OpenAI", "SQLAlchemy", "Docker"],
     summary: "PC 부품 리스트를 입력받아 LLM으로 부품 간 호환성을 자동 판단하고 결과를 HTML로 반환하는 API.",
-    screenshots: [],
+    screenshots: [
+      { src: "assets/img/ai-1-estimate.png", caption: "견적 화면 · 부품 선택 후 'AI 호환성 체크' 실행" },
+      { src: "assets/img/ai-2-result.png", caption: "AI 호환성 체크 결과 · 부품별 ✅/❌ 판정 및 평가 요약" },
+    ],
     description:
       "CPU·메모리·메인보드 등 PC 부품 조합의 호환 여부를 수작업으로 판단하기 어려운 문제를 LLM으로 자동화했습니다. 비용과 응답 지연을 줄이기 위한 캐시 전략을 함께 설계했습니다.",
     highlights: [
