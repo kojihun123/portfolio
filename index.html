@@ -172,102 +172,8 @@
     <!-- ===== PROJECTS ===== -->
     <section class="section container" id="projects">
       <h2 class="section__title">Projects</h2>
-      <div class="projects">
-        <article class="card card--wide">
-          <div class="card__body">
-            <div class="card__titlebar">
-              <h3 class="card__title">DEVSMILE — Laravel 쇼핑몰</h3>
-              <span class="card__badge">개인 프로젝트 · 1인 단독</span>
-            </div>
-            <p class="card__desc">
-              기획부터 개발, AWS 배포까지 전 과정을 혼자 수행한 커머스 서비스.
-              결제 멱등성, 비동기 Queue, CI/CD 등 실무에서 미처 다루지 못했던 영역을 직접 구현했습니다.
-            </p>
-            <ul class="card__highlights">
-              <li>💳 토스페이먼츠 위젯 SDK v2 연동 · <code>DB::transaction + lockForUpdate</code>로 동시 결제 직렬화(멱등성 보장), 재고 부족 시 자동 롤백·결제 취소</li>
-              <li>📨 Laravel Queue + Redis 비동기 이메일 발송, Queue Worker 컨테이너 분리</li>
-              <li>🐳 Dockerfile 멀티스테이지 빌드 · Docker Compose 7개 컨테이너 운영(nginx/PHP-FPM/MySQL/Redis/Worker/Scheduler/certbot)</li>
-              <li>🚀 GitHub Actions CI/CD — main push 시 자동 빌드·마이그레이션·캐시 갱신, AWS Lightsail 배포</li>
-            </ul>
-            <div class="card__tags">
-              <span>PHP 8.4</span><span>Laravel 12</span><span>MySQL 8.0</span><span>Redis</span>
-              <span>Docker</span><span>Nginx</span><span>AWS Lightsail</span><span>GitHub Actions</span>
-              <span>Tailwind</span><span>Vite</span>
-            </div>
-            <div class="card__links">
-              <a href="https://github.com/kojihun123/devsmile" target="_blank" rel="noopener">GitHub ↗</a>
-              <a href="https://devsmile.org" target="_blank" rel="noopener">라이브 데모 ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <h3 class="projects__subhead">대원씨티에스 · 주요 실무 프로젝트</h3>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">🕷️ 경쟁사 가격 비교 크롤링 시스템</h3>
-            <p class="card__desc">경쟁사 상품 가격·쿠폰을 자동 수집·비교하고 자사 가격을 자동 갱신하는 3계층(프론트·API·크롤러) 시스템.</p>
-            <ul class="card__highlights">
-              <li>Selenium + JSoup 하이브리드 크롤링, 계정·프록시 풀 라운드로빈 병렬 수집으로 차단 리스크 분산</li>
-              <li>전체/중요상품 스케줄 크롤링 + 15분 주기 헬스체크 알림톡·리포트 메일 모니터링</li>
-              <li>수집 성공 시 자사 가격 자동 갱신, DB 조회·갱신 3회 재시도 패턴 적용</li>
-            </ul>
-            <div class="card__tags"><span>Java 8</span><span>Spring MVC</span><span>Selenium</span><span>JSoup</span><span>Proxy Pool</span><span>Tomcat</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">🧩 대표상품(옵션 통합) 관리 시스템</h3>
-            <p class="card__desc">옵션만 다른 동일 상품군을 하나의 대표상품으로 묶어 검색 결과 중복 노출을 제거한 상품 관리 시스템.</p>
-            <ul class="card__highlights">
-              <li>대표상품 마스터 · 하위상품 매핑 2테이블 구조 설계, 복잡한 정리 로직은 DB 프로시저로 분리</li>
-              <li>5분 주기 DB 이벤트 프로시저로 품절/무의미 그룹 정리 및 대표상품 정합성 자동 관리</li>
-              <li>임시-기존 테이블 비교 DELTA 증분 색인으로 검색엔진 연동, GROUP_CONCAT 키워드 색인</li>
-            </ul>
-            <div class="card__tags"><span>PHP</span><span>MySQL Procedure</span><span>MySQL Event</span><span>KONAN Search</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">🤖 AI 부품 호환성 체크 API</h3>
-            <p class="card__desc">PC 부품 리스트를 입력받아 LLM으로 부품 간 호환성을 자동 판단하고 결과를 HTML로 반환하는 API.</p>
-            <ul class="card__highlights">
-              <li>캐시-우선 전략 : DB 스펙 캐시 우선 조회, 없으면 OpenAI로 스펙 추출 후 저장해 중복 호출·비용 절감</li>
-              <li>카테고리별 SPEC_GUIDE 프롬프트 + 구조화 스키마 파싱(status/reason/요약)으로 응답 품질 확보</li>
-              <li>결과 테이블·요약 문구를 HTML로 자동 렌더링해 수작업 검토 부담 제거</li>
-            </ul>
-            <div class="card__tags"><span>Python</span><span>FastAPI</span><span>OpenAI</span><span>SQLAlchemy</span><span>Docker</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">🎯 OKR 성과관리 시스템</h3>
-            <p class="card__desc">OKR 수립부터 성과관리, 협업 미팅까지 지원하는 사내 웹 플랫폼 (멀티 테넌트 운영).</p>
-            <ul class="card__highlights">
-              <li>CodeIgniter 4 MVC + MS SQL 다중 DB 그룹(default/okrdb/ctsdb) 구성</li>
-              <li>OKR 맵·이니셔티브·사례 공유·CFR/스프린트 미팅 등 성과관리 전 과정 모듈 구현</li>
-              <li>Microsoft Graph(캘린더·메일) 및 사내 암호화 API 기반 토큰 자동 로그인 연동</li>
-            </ul>
-            <div class="card__tags"><span>PHP</span><span>CodeIgniter 4</span><span>MS SQL Server</span><span>MS Graph API</span></div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__body">
-            <h3 class="card__title">🛒 외부 마켓 주문 자동화</h3>
-            <p class="card__desc">외부 마켓(MMPI·아이마켓) 주문을 컴코 정식 주문으로 자동 생성·확정하는 관리자 자동화 기능.</p>
-            <ul class="card__highlights">
-              <li>사이트별 임시주문 등록 → 공통 로직으로 정식 주문 생성·확정 (유효성 검증·정규화 포함)</li>
-              <li>품목코드 ↔ 상품코드 사전 매핑, 여신 한도 LOCK·확정은 DB 프로시저로 처리</li>
-              <li>RPA API 연동으로 거래명세서·꼬리표 이미지 자동 수집</li>
-            </ul>
-            <div class="card__tags"><span>PHP</span><span>CodeIgniter 2</span><span>MySQL Procedure</span><span>RPA</span></div>
-          </div>
-        </article>
-      </div>
+      <p class="section__sub">카드를 클릭하면 상세 내용과 화면을 볼 수 있어요</p>
+      <div class="projects-grid" id="projects-container"></div>
     </section>
 
     <!-- ===== CONTACT ===== -->
@@ -286,6 +192,14 @@
   <footer class="site-footer">
     <p class="container">© <span id="year"></span> 고지훈. Built with HTML, CSS & JS.</p>
   </footer>
+
+  <!-- ===== 프로젝트 상세 모달 ===== -->
+  <div class="pmodal" id="projectModal" aria-hidden="true">
+    <div class="pmodal__backdrop" data-close></div>
+    <div class="pmodal__dialog" role="dialog" aria-modal="true" aria-label="프로젝트 상세">
+      <div class="pmodal__content" id="modal-content"></div>
+    </div>
+  </div>
 
   <script src="js/main.js"></script>
 </body>
